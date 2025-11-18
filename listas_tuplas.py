@@ -31,6 +31,10 @@ print(equipos)
 print("el equipo es: ", equipos[3])#muestra la posición
 #NO SE PUEDEN AGREGAR VARIABLES A LA TUPLA
 
+for equipo in equipos:#recorrer la tupla con un ciclo for
+    print("equipo: ", equipo)             
+#NO SE PUEDEN MODIFICAR LAS VARIABLES DE LA TUPLA
+
            
 
 
